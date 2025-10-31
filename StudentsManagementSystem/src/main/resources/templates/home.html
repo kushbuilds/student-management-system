@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #2d89ef;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        nav {
+            background-color: #1b5fa7;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        footer {
+            background-color: #2d89ef;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Student Management System</h1>
+    </header>
+
+    <nav>
+        <a th:href="@{/home}">Home</a>
+        <a th:href="@{/students}">View Students</a>
+        <a th:href="@{students/new}">Add Student</a>
+        <a th:href="@{/about}">About</a>
+
+    </nav>
+
+    <main>
+        <h2>Manage your students easily and efficiently!</h2>
+        <p>Use this system to add, view, update, and delete student details.</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="Students Icon" width="150">
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Student Management System | Designed by Kush</p>
+    </footer>
+</body>
+</html>
